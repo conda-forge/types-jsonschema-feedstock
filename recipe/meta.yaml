@@ -1,4 +1,4 @@
-{% set version = "4.26.0.20261224" %}
+{% set version = "4.26.0.20261230" %}
 
 package:
   name: types-jsonschema
@@ -6,7 +6,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/t/types-jsonschema/types_jsonschema-{{ version }}.tar.gz
-    sha256: 321740e318035b9321dd2eeff88e4314c1c8ccedcc7f339f6012394eefe5462f
+    sha256: 7e2ba816c3fea7a131ba818d7768c75c6bd347969a1acba9e4d9d81ac15d6eb1
   - url: https://raw.githubusercontent.com/python/typeshed/main/LICENSE
     sha256: 295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe
 
